@@ -1,0 +1,3042 @@
+fileFormatVersion: 2
+guid: 41f94ae3af3a17f41a812819f32a2e05
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7624963955149813155
+    second: ghost_bog_0
+  - first:
+      213: 9086778278998955424
+    second: ghost_bog_1
+  - first:
+      213: -11811762611921846
+    second: ghost_bog_2
+  - first:
+      213: 7524189384217653664
+    second: ghost_bog_3
+  - first:
+      213: -4810595003558653734
+    second: ghost_bog_4
+  - first:
+      213: -2305559884710354988
+    second: ghost_bog_5
+  - first:
+      213: 5566707729416747369
+    second: ghost_bog_6
+  - first:
+      213: -52878804506711791
+    second: ghost_bog_7
+  - first:
+      213: -4416623956392437839
+    second: ghost_bog_8
+  - first:
+      213: 5465859126842410817
+    second: ghost_bog_9
+  - first:
+      213: 2600997288548441314
+    second: ghost_bog_10
+  - first:
+      213: -5915765025294599247
+    second: ghost_bog_11
+  - first:
+      213: 9174383650571865335
+    second: ghost_bog_12
+  - first:
+      213: 1442904237111899380
+    second: ghost_bog_13
+  - first:
+      213: 6966352690100520217
+    second: ghost_bog_14
+  - first:
+      213: -761885230826160929
+    second: ghost_bog_15
+  - first:
+      213: 4319406315900918987
+    second: ghost_bog_16
+  - first:
+      213: 2648323616670081999
+    second: ghost_bog_17
+  - first:
+      213: -935773086413520641
+    second: ghost_bog_18
+  - first:
+      213: 865287270954512411
+    second: ghost_bog_19
+  - first:
+      213: -6347444048126123368
+    second: ghost_bog_20
+  - first:
+      213: 648732327160834528
+    second: ghost_bog_21
+  - first:
+      213: 9024955684740360156
+    second: ghost_bog_22
+  - first:
+      213: -2197481115314904716
+    second: ghost_bog_23
+  - first:
+      213: -5740243008632553122
+    second: ghost_bog_24
+  - first:
+      213: 1139490489347751969
+    second: ghost_bog_25
+  - first:
+      213: -4457162614463882273
+    second: ghost_bog_26
+  - first:
+      213: -4619672493447007892
+    second: ghost_bog_27
+  - first:
+      213: -3084965874035098652
+    second: ghost_bog_28
+  - first:
+      213: -473527812038283169
+    second: ghost_bog_29
+  - first:
+      213: 2740543310675944679
+    second: ghost_bog_30
+  - first:
+      213: -723974471796068283
+    second: ghost_bog_31
+  - first:
+      213: -1528983166005944795
+    second: ghost_bog_32
+  - first:
+      213: -6484599421888875098
+    second: ghost_bog_33
+  - first:
+      213: 8294975062113939822
+    second: ghost_bog_34
+  - first:
+      213: 8332404449794854715
+    second: ghost_bog_35
+  - first:
+      213: -7250114502307782992
+    second: ghost_bog_36
+  - first:
+      213: -3176509327159004979
+    second: ghost_bog_37
+  - first:
+      213: -3646430278463522728
+    second: ghost_bog_38
+  - first:
+      213: 7843485920880547927
+    second: ghost_bog_39
+  - first:
+      213: 5604610693197728751
+    second: ghost_bog_40
+  - first:
+      213: 8027649690186287519
+    second: ghost_bog_41
+  - first:
+      213: -7954693482886888220
+    second: ghost_bog_42
+  - first:
+      213: 1732125214860720123
+    second: ghost_bog_43
+  - first:
+      213: -4749989452493355998
+    second: ghost_bog_44
+  - first:
+      213: -5111868028426615038
+    second: ghost_bog_45
+  - first:
+      213: -2229428715521201557
+    second: ghost_bog_46
+  - first:
+      213: 3899420148193249003
+    second: ghost_bog_47
+  - first:
+      213: -411951601274830848
+    second: ghost_bog_48
+  - first:
+      213: -8399825395584221377
+    second: ghost_bog_49
+  - first:
+      213: 6620598847563522840
+    second: ghost_bog_50
+  - first:
+      213: 634924978431943019
+    second: ghost_bog_51
+  - first:
+      213: 8368688406888554599
+    second: ghost_bog_52
+  - first:
+      213: -3426483818525731225
+    second: ghost_bog_53
+  - first:
+      213: 7759189844938164509
+    second: ghost_bog_54
+  - first:
+      213: -8871783269642499910
+    second: ghost_bog_55
+  - first:
+      213: -244452300744637765
+    second: ghost_bog_56
+  - first:
+      213: -1399323814331985494
+    second: ghost_bog_57
+  - first:
+      213: 9131363242023801552
+    second: ghost_bog_58
+  - first:
+      213: 3418817768320505105
+    second: ghost_bog_59
+  - first:
+      213: -4499102412309235600
+    second: ghost_bog_60
+  - first:
+      213: -8569444708773545831
+    second: ghost_bog_61
+  - first:
+      213: 4463990424031869941
+    second: ghost_bog_62
+  - first:
+      213: -8216796873250709921
+    second: ghost_bog_63
+  - first:
+      213: -1036806047352299956
+    second: ghost_bog_64
+  - first:
+      213: 1019224676948529942
+    second: ghost_bog_65
+  - first:
+      213: -1512869800480808812
+    second: ghost_bog_66
+  - first:
+      213: 772443600542203196
+    second: ghost_bog_67
+  - first:
+      213: -3641210598838755036
+    second: ghost_bog_68
+  - first:
+      213: -5109379310725805261
+    second: ghost_bog_69
+  - first:
+      213: -258891649474849208
+    second: ghost_bog_70
+  - first:
+      213: 631176492614463324
+    second: ghost_bog_71
+  - first:
+      213: 4056944908162471800
+    second: ghost_bog_72
+  - first:
+      213: 4039215135138028583
+    second: ghost_bog_73
+  - first:
+      213: 8232560227534495824
+    second: ghost_bog_74
+  - first:
+      213: -8670757315260581764
+    second: ghost_bog_75
+  - first:
+      213: 5925375722909591324
+    second: ghost_bog_76
+  - first:
+      213: -5932269007635685546
+    second: ghost_bog_77
+  - first:
+      213: -3614738583159357009
+    second: ghost_bog_78
+  - first:
+      213: -4678546100548957307
+    second: ghost_bog_79
+  - first:
+      213: -749825937407587964
+    second: ghost_bog_80
+  - first:
+      213: -2832223246766748749
+    second: ghost_bog_81
+  - first:
+      213: -3102009895635290270
+    second: ghost_bog_82
+  - first:
+      213: 5707745520767573761
+    second: ghost_bog_83
+  - first:
+      213: 2929785722372897275
+    second: ghost_bog_84
+  - first:
+      213: 6892305138600364028
+    second: ghost_bog_85
+  - first:
+      213: -6847115981237449880
+    second: ghost_bog_86
+  - first:
+      213: -2441932578675548974
+    second: ghost_bog_87
+  - first:
+      213: -7389625063368953606
+    second: ghost_bog_88
+  - first:
+      213: 5432500035340042186
+    second: ghost_bog_89
+  - first:
+      213: 5318232965011127522
+    second: ghost_bog_90
+  - first:
+      213: -5866950943304912203
+    second: ghost_bog_91
+  - first:
+      213: -3113422590144526298
+    second: ghost_bog_92
+  - first:
+      213: 2210073810087545635
+    second: ghost_bog_93
+  - first:
+      213: -7148570499523262999
+    second: ghost_bog_94
+  - first:
+      213: -177447850680810371
+    second: ghost_bog_95
+  - first:
+      213: 8140153696684603989
+    second: ghost_bog_96
+  - first:
+      213: 5004372176404754769
+    second: ghost_bog_97
+  - first:
+      213: 2594962451256947786
+    second: ghost_bog_98
+  - first:
+      213: 9069437210917629045
+    second: ghost_bog_99
+  - first:
+      213: -2258421577171592170
+    second: ghost_bog_100
+  - first:
+      213: 760829828787024564
+    second: ghost_bog_101
+  - first:
+      213: -4174500238798575754
+    second: ghost_bog_102
+  - first:
+      213: -1347546490316079585
+    second: ghost_bog_103
+  - first:
+      213: 5624754321970924005
+    second: ghost_bog_104
+  - first:
+      213: -6858575093629778728
+    second: ghost_bog_105
+  - first:
+      213: 8641750516092301027
+    second: ghost_bog_106
+  - first:
+      213: 9190302082419757829
+    second: ghost_bog_107
+  - first:
+      213: -1516715147221627034
+    second: ghost_bog_108
+  - first:
+      213: -5442873473894364635
+    second: ghost_bog_109
+  - first:
+      213: 4147287718634040433
+    second: ghost_bog_110
+  - first:
+      213: -2761123466574760561
+    second: ghost_bog_111
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ghost_bog_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1223
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5bcd3815051d960800000000000000
+      internalID: 7624963955149813155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1223
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5d77073b8ba1e70800000000000000
+      internalID: 9086778278998955424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1219
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c5855b34906dff0800000000000000
+      internalID: -11811762611921846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_3
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1221
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1fe0d416a4b6860800000000000000
+      internalID: 7524189384217653664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_4
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1159
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad01e96f4555d3db0800000000000000
+      internalID: -4810595003558653734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_5
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1159
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfd27f00810100e0800000000000000
+      internalID: -2305559884710354988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_6
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1155
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9697e4caf2be04d40800000000000000
+      internalID: 5566707729416747369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_7
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1157
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119ea39e103244ff0800000000000000
+      internalID: -52878804506711791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1157
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b79fb479eff4b2c0800000000000000
+      internalID: -4416623956392437839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_9
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1157
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147c4cf9ae1aadb40800000000000000
+      internalID: 5465859126842410817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_10
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1095
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec1fa5d049981420800000000000000
+      internalID: 2600997288548441314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_11
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1099
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbb2a47d0bf6eda0800000000000000
+      internalID: -5915765025294599247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_12
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1089
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fccc7d7255f15f70800000000000000
+      internalID: 9174383650571865335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_13
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1091
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4f5f142c9360410800000000000000
+      internalID: 1442904237111899380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_14
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1095
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9154781ccd47da060800000000000000
+      internalID: 6966352690100520217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_15
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1093
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc7df05b6d3d65f0800000000000000
+      internalID: -761885230826160929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_16
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1035
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc5adbb82d91fb30800000000000000
+      internalID: 4319406315900918987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_17
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1033
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3e5e54c4cb0c420800000000000000
+      internalID: 2648323616670081999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_18
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1029
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff083f9f5577303f0800000000000000
+      internalID: -935773086413520641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_19
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 971
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1039ed303e120c00800000000000000
+      internalID: 865287270954512411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_20
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 969
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89266c7b44959e7a0800000000000000
+      internalID: -6347444048126123368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_21
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 963
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9ebba4d92c00900800000000000000
+      internalID: 648732327160834528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_22
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 989
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7679601651f3d70800000000000000
+      internalID: 9024955684740360156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_23
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 999
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471a601819af081e0800000000000000
+      internalID: -2197481115314904716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_24
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 963
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e518902956f8650b0800000000000000
+      internalID: -5740243008632553122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_25
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 963
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1204282109840df00800000000000000
+      internalID: 1139490489347751969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_26
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 963
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb9aba973af422c0800000000000000
+      internalID: -4457162614463882273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_27
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 963
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61b271e750a3efb0800000000000000
+      internalID: -4619672493447007892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_28
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 903
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb7fe5e1efff25d0800000000000000
+      internalID: -3084965874035098652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_29
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 905
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50b03cb6f0bd69f0800000000000000
+      internalID: -473527812038283169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_30
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 901
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4a96cfe9d580620800000000000000
+      internalID: 2740543310675944679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_31
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 903
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540f42ebd0de3f5f0800000000000000
+      internalID: -723974471796068283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_32
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 839
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ed9a259e5f7cae0800000000000000
+      internalID: -1528983166005944795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_33
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 839
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a53c93ce231206a0800000000000000
+      internalID: -6484599421888875098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_34
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 837
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61760ecedbad1370800000000000000
+      internalID: 8294975062113939822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_35
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 837
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f08ea33b5a2a370800000000000000
+      internalID: 8332404449794854715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_36
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 837
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be590dd54b626b90800000000000000
+      internalID: -7250114502307782992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_37
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 839
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0f8f8c895cae3d0800000000000000
+      internalID: -3176509327159004979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_38
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 775
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858f3f93bf6456dc0800000000000000
+      internalID: -3646430278463522728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_39
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 779
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758dcd273e8a9dc60800000000000000
+      internalID: 7843485920880547927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_40
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 773
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb08602bb397cd40800000000000000
+      internalID: 5604610693197728751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_41
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 773
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9904d46cd0f76f60800000000000000
+      internalID: 8027649690186287519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_42
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 775
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4896f4c604b9190800000000000000
+      internalID: -7954693482886888220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_43
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 777
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7354aa4beb90810800000000000000
+      internalID: 1732125214860720123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_44
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 711
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224084d62c5a41eb0800000000000000
+      internalID: -4749989452493355998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_45
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 713
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20784faac1ffe09b0800000000000000
+      internalID: -5111868028426615038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_46
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 711
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6aad4f256a7f01e0800000000000000
+      internalID: -2229428715521201557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_47
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 647
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be64f0bf6f58d1630800000000000000
+      internalID: 3899420148193249003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_48
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 651
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0004c558334784af0800000000000000
+      internalID: -411951601274830848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_49
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 643
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fb5e09e43dd6b80800000000000000
+      internalID: -8399825395584221377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_50
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 669
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813626d039711eb50800000000000000
+      internalID: 6620598847563522840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_51
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 679
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61657667e4bfc800800000000000000
+      internalID: 634924978431943019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_52
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 643
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760a58054cd832470800000000000000
+      internalID: 8368688406888554599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_53
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 643
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76656201f1fa270d0800000000000000
+      internalID: -3426483818525731225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_54
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 643
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d198b54dd0e2eab60800000000000000
+      internalID: 7759189844938164509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_55
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 643
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab884b8fe1811e480800000000000000
+      internalID: -8871783269642499910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_56
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 583
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2c6997de78b9cf0800000000000000
+      internalID: -244452300744637765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_57
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 585
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa15ff0a76a949ce0800000000000000
+      internalID: -1399323814331985494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_58
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 581
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d253e31d7e19be70800000000000000
+      internalID: 9131363242023801552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_59
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 583
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115998885a4127f20800000000000000
+      internalID: 3418817768320505105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_60
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 519
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078743a713aff81c0800000000000000
+      internalID: -4499102412309235600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_61
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 519
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998b333b077331980800000000000000
+      internalID: -8569444708773545831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_62
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 517
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb3a21b3a743fd30800000000000000
+      internalID: 4463990424031869941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_63
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 517
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ed95a37c218fd80800000000000000
+      internalID: -8216796873250709921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_64
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 517
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ed696a4668c91f0800000000000000
+      internalID: -1036806047352299956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_65
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 519
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61354df8173052e00800000000000000
+      internalID: 1019224676948529942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_66
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 455
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490ece69ee4310be0800000000000000
+      internalID: -1512869800480808812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_67
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 459
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d7753bc5548ba00800000000000000
+      internalID: 772443600542203196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_68
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 453
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42124d79042d77dc0800000000000000
+      internalID: -3641210598838755036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_69
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 453
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b45796696d719b0800000000000000
+      internalID: -5109379310725805261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_70
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 455
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8469cbd9a6b386cf0800000000000000
+      internalID: -258891649474849208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_71
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 457
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5facd80da362c800800000000000000
+      internalID: 631176492614463324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_72
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 391
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8779a5c36e92d4830800000000000000
+      internalID: 4056944908162471800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_73
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 393
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c9845c3cc2e0830800000000000000
+      internalID: 4039215135138028583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_74
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 391
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050e332b8edef3270800000000000000
+      internalID: 8232560227534495824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_75
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 327
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78f54259284ba780800000000000000
+      internalID: -8670757315260581764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_76
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 331
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17efb473d92b3250800000000000000
+      internalID: 5925375722909591324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_77
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 323
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fd0df94c85cada0800000000000000
+      internalID: -5932269007635685546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_78
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 349
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa143ea096ed5ddc0800000000000000
+      internalID: -3614738583159357009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_79
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 359
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b8d7b0c17721fb0800000000000000
+      internalID: -4678546100548957307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_80
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 323
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489427d58451895f0800000000000000
+      internalID: -749825937407587964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_81
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 323
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb4ddb76fbe1b8d0800000000000000
+      internalID: -2832223246766748749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_82
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 323
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26779e06f6273f4d0800000000000000
+      internalID: -3102009895635290270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_83
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 323
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f9da96f4cf53f40800000000000000
+      internalID: 5707745520767573761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_84
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 263
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf93c028790b8a820800000000000000
+      internalID: 2929785722372897275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_85
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 263
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7cfdda10366af50800000000000000
+      internalID: 6892305138600364028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_86
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 259
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b017aea482af0a0800000000000000
+      internalID: -6847115981237449880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_87
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 261
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc1792f1438c1ed0800000000000000
+      internalID: -2441932578675548974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_88
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 199
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0f1922827c27990800000000000000
+      internalID: -7389625063368953606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_89
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 199
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf7db0effd146b40800000000000000
+      internalID: 5432500035340042186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_90
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 195
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecb24854b82ec940800000000000000
+      internalID: 5318232965011127522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_91
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 197
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2faa59337649ea0800000000000000
+      internalID: -5866950943304912203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_92
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 197
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62842ce56a6eac4d0800000000000000
+      internalID: -3113422590144526298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_93
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 197
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b89a9bb62cbae10800000000000000
+      internalID: 2210073810087545635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_94
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 135
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e54414610d2bcc90800000000000000
+      internalID: -7148570499523262999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_95
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 135
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d748306be14998df0800000000000000
+      internalID: -177447850680810371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_96
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 133
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55af7f3a8a2a7f070800000000000000
+      internalID: 8140153696684603989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_97
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 135
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151347aeaf9137540800000000000000
+      internalID: 5004372176404754769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_98
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 135
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44b5a8c998230420800000000000000
+      internalID: 2594962451256947786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_99
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 133
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c6475671d1ddd70800000000000000
+      internalID: 9069437210917629045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_100
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 69
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c1c9b8a8978a0e0800000000000000
+      internalID: -2258421577171592170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_101
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 71
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b23f5fb2b20f8a00800000000000000
+      internalID: 760829828787024564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_102
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 69
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677a0a776223116c0800000000000000
+      internalID: -4174500238798575754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_103
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 5
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1eb26e4b9d8c4de0800000000000000
+      internalID: -1347546490316079585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_104
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 9
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e98bed21442f0e40800000000000000
+      internalID: 5624754321970924005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_105
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 3
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d40bd66a4271d0a0800000000000000
+      internalID: -6858575093629778728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_106
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 29
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eeea35fe4aade770800000000000000
+      internalID: 8641750516092301027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_107
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 39
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50399293d038a8f70800000000000000
+      internalID: 9190302082419757829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_108
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 3
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f86680c9b83fae0800000000000000
+      internalID: -1516715147221627034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_109
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 3
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a412fb9670774b0800000000000000
+      internalID: -5442873473894364635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_110
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 3
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ca582f4302e8930800000000000000
+      internalID: 4147287718634040433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ghost_bog_111
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 3
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85f0d116d48ea9d0800000000000000
+      internalID: -2761123466574760561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ghost_bog_0: 7624963955149813155
+      ghost_bog_1: 9086778278998955424
+      ghost_bog_10: 2600997288548441314
+      ghost_bog_100: -2258421577171592170
+      ghost_bog_101: 760829828787024564
+      ghost_bog_102: -4174500238798575754
+      ghost_bog_103: -1347546490316079585
+      ghost_bog_104: 5624754321970924005
+      ghost_bog_105: -6858575093629778728
+      ghost_bog_106: 8641750516092301027
+      ghost_bog_107: 9190302082419757829
+      ghost_bog_108: -1516715147221627034
+      ghost_bog_109: -5442873473894364635
+      ghost_bog_11: -5915765025294599247
+      ghost_bog_110: 4147287718634040433
+      ghost_bog_111: -2761123466574760561
+      ghost_bog_12: 9174383650571865335
+      ghost_bog_13: 1442904237111899380
+      ghost_bog_14: 6966352690100520217
+      ghost_bog_15: -761885230826160929
+      ghost_bog_16: 4319406315900918987
+      ghost_bog_17: 2648323616670081999
+      ghost_bog_18: -935773086413520641
+      ghost_bog_19: 865287270954512411
+      ghost_bog_2: -11811762611921846
+      ghost_bog_20: -6347444048126123368
+      ghost_bog_21: 648732327160834528
+      ghost_bog_22: 9024955684740360156
+      ghost_bog_23: -2197481115314904716
+      ghost_bog_24: -5740243008632553122
+      ghost_bog_25: 1139490489347751969
+      ghost_bog_26: -4457162614463882273
+      ghost_bog_27: -4619672493447007892
+      ghost_bog_28: -3084965874035098652
+      ghost_bog_29: -473527812038283169
+      ghost_bog_3: 7524189384217653664
+      ghost_bog_30: 2740543310675944679
+      ghost_bog_31: -723974471796068283
+      ghost_bog_32: -1528983166005944795
+      ghost_bog_33: -6484599421888875098
+      ghost_bog_34: 8294975062113939822
+      ghost_bog_35: 8332404449794854715
+      ghost_bog_36: -7250114502307782992
+      ghost_bog_37: -3176509327159004979
+      ghost_bog_38: -3646430278463522728
+      ghost_bog_39: 7843485920880547927
+      ghost_bog_4: -4810595003558653734
+      ghost_bog_40: 5604610693197728751
+      ghost_bog_41: 8027649690186287519
+      ghost_bog_42: -7954693482886888220
+      ghost_bog_43: 1732125214860720123
+      ghost_bog_44: -4749989452493355998
+      ghost_bog_45: -5111868028426615038
+      ghost_bog_46: -2229428715521201557
+      ghost_bog_47: 3899420148193249003
+      ghost_bog_48: -411951601274830848
+      ghost_bog_49: -8399825395584221377
+      ghost_bog_5: -2305559884710354988
+      ghost_bog_50: 6620598847563522840
+      ghost_bog_51: 634924978431943019
+      ghost_bog_52: 8368688406888554599
+      ghost_bog_53: -3426483818525731225
+      ghost_bog_54: 7759189844938164509
+      ghost_bog_55: -8871783269642499910
+      ghost_bog_56: -244452300744637765
+      ghost_bog_57: -1399323814331985494
+      ghost_bog_58: 9131363242023801552
+      ghost_bog_59: 3418817768320505105
+      ghost_bog_6: 5566707729416747369
+      ghost_bog_60: -4499102412309235600
+      ghost_bog_61: -8569444708773545831
+      ghost_bog_62: 4463990424031869941
+      ghost_bog_63: -8216796873250709921
+      ghost_bog_64: -1036806047352299956
+      ghost_bog_65: 1019224676948529942
+      ghost_bog_66: -1512869800480808812
+      ghost_bog_67: 772443600542203196
+      ghost_bog_68: -3641210598838755036
+      ghost_bog_69: -5109379310725805261
+      ghost_bog_7: -52878804506711791
+      ghost_bog_70: -258891649474849208
+      ghost_bog_71: 631176492614463324
+      ghost_bog_72: 4056944908162471800
+      ghost_bog_73: 4039215135138028583
+      ghost_bog_74: 8232560227534495824
+      ghost_bog_75: -8670757315260581764
+      ghost_bog_76: 5925375722909591324
+      ghost_bog_77: -5932269007635685546
+      ghost_bog_78: -3614738583159357009
+      ghost_bog_79: -4678546100548957307
+      ghost_bog_8: -4416623956392437839
+      ghost_bog_80: -749825937407587964
+      ghost_bog_81: -2832223246766748749
+      ghost_bog_82: -3102009895635290270
+      ghost_bog_83: 5707745520767573761
+      ghost_bog_84: 2929785722372897275
+      ghost_bog_85: 6892305138600364028
+      ghost_bog_86: -6847115981237449880
+      ghost_bog_87: -2441932578675548974
+      ghost_bog_88: -7389625063368953606
+      ghost_bog_89: 5432500035340042186
+      ghost_bog_9: 5465859126842410817
+      ghost_bog_90: 5318232965011127522
+      ghost_bog_91: -5866950943304912203
+      ghost_bog_92: -3113422590144526298
+      ghost_bog_93: 2210073810087545635
+      ghost_bog_94: -7148570499523262999
+      ghost_bog_95: -177447850680810371
+      ghost_bog_96: 8140153696684603989
+      ghost_bog_97: 5004372176404754769
+      ghost_bog_98: 2594962451256947786
+      ghost_bog_99: 9069437210917629045
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
